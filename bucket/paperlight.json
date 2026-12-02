@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "A light, fast PDF app: view, comment, fill & sign, edit, organise, convert, OCR and print.",
     "homepage": "https://github.com/SdSarthak/paperlight",
     "license": "AGPL-3.0-or-later",
@@ -7,8 +7,8 @@
     "depends": [],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SdSarthak/paperlight/releases/download/v1.0.0/Paperlight_1.0.0_x64-portable.zip",
-            "hash": "57f47c8ce2b02382ccdf060dc9739bd12d6d9c75a9cc75aa188725bdac3c6caf"
+            "url": "https://github.com/SdSarthak/paperlight/releases/download/v1.0.1/Paperlight_1.0.1_x64-portable.zip",
+            "hash": "28fd1c392d37f3fefc84160aeca7da7516123b92ed76c2fcf525e02763695fb5"
         }
     },
     "bin": "paperlight.exe",
